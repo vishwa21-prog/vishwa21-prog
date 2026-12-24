@@ -1,16 +1,30 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**vishwa21-prog/vishwa21-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```text
+  ·  ✦  ·     ✦        ·   ✦
+      v i s h w a   k e e r t h i
+  ✦      ·        ✦     ·       ·
+```
 
-Here are some ideas to get you started:
+### I build applied AI systems - vision, language and voice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*One model, one idea, one step at a time.*
+
+</div>
+
+---
+
+#### ✦ also exploring
+
+Speech synthesis for Indian languages · emergency triage for rural health centers · seismic sensing with distributed acoustic sensing · real-time collaborative interfaces
+
+#### ✦ toolbox
+
+`Python` `PyTorch` `Hugging Face` `PEFT / LoRA` `LangChain` `FAISS` `FastAPI`
+`JavaScript` `TypeScript` `Node.js` `Socket.IO`
+
+<div align="center">
+
+<sub>· · ·</sub>
+
+</div>
