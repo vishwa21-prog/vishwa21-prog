@@ -6,7 +6,7 @@
   ✦      ·        ✦     ·       ·
 ```
 
-### A student building with AI - vision, language and voice.
+### Building with AI - vision, language and voice.
 
 *One model, one idea, one step at a time.*
 
