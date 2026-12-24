@@ -6,7 +6,7 @@
   ✦      ·        ✦     ·       ·
 ```
 
-### I build applied AI systems - vision, language and voice.
+### A student building with AI - vision, language and voice.
 
 *One model, one idea, one step at a time.*
 
